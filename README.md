@@ -4,6 +4,12 @@
 
 Built by an IBM Power Administrator, designed for IBM Power Administrators.
 
+# ⚡ PowerVM Automation Portal (PVMAP)
+
+Modern automation portal for IBM Power Systems administration.
+
+![PVMAP Dashboard](assets/screenshots/dashboard.png)
+
 A modern web administration portal for **IBM Power Systems**, focused on simplifying the management and automation of PowerVM environments.
 
 > **Current Version:** v0.2.0-alpha
@@ -40,12 +46,6 @@ The goal of this project is to provide a modern, lightweight and extensible auto
 - ✅ Managed System dashboard
 - ✅ Modular Flask architecture
 - ✅ Responsive web interface
-
----
-
-## 🖼 Dashboard
-
-![PVMAP Dashboard](assets/screenshots/dashboard.png)
 
 ---
 
