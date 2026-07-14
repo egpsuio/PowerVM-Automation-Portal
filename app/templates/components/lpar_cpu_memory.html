@@ -1,0 +1,58 @@
+<div class="card">
+    <h3>CPU & Memory</h3>
+<table class="info-table">
+
+    {% if profile %}
+
+<table class="info-table">
+<tr>
+    <td><b>Processor Mode</b></td>
+    <td>{{ profile.proc_mode }}</td>
+</tr>
+
+<tr>
+    <td><b>Sharing Mode</b></td>
+    <td>{{ profile.sharing_mode }}</td>
+</tr>
+
+<tr>
+    <td><b>Minimum CPUs</b></td>
+    <td>{{ profile.min_procs }}</td>
+</tr>
+
+<tr>
+    <td><b>Desired CPUs</b></td>
+    <td>{{ profile.desired_procs }}</td>
+</tr>
+
+<tr>
+    <td><b>Maximum CPUs</b></td>
+    <td>{{ profile.max_procs }}</td>
+</tr>
+
+<tr>
+    <td><b>Processor Units</b></td>
+    <td>{{ profile.desired_proc_units }}</td>
+</tr>
+
+<tr>
+    <td><b>Minimum Memory</b></td>
+    <td>{{ profile.min_mem }} MB</td>
+</tr>
+
+<tr>
+    <td><b>Desired Memory</b></td>
+    <td>{{ profile.desired_mem }} MB</td>
+</tr>
+
+<tr>
+    <td><b>Maximum Memory</b></td>
+    <td>{{ profile.max_mem }} MB</td>
+</tr>
+
+</table>
+{% endif %}
+
+</table>
+
+</div>

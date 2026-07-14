@@ -1,0 +1,14 @@
+<form method="get" action="/">
+
+LPAR:
+
+<select name="lpar" onchange="this.form.submit()">
+{% for lpar in lpars %}
+    <option value="{{ lpar.name }}"
+        {% if lpar.name == selected_lpar %}selected{% endif %}>
+        {{ lpar.name }} ({{ lpar.state }})
+    </option>
+{% endfor %}
+</select>
+
+</form>

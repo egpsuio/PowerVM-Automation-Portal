@@ -1,0 +1,71 @@
+<link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+<header class="header">
+
+    <div>
+        <div class="logo">
+            ⚡ PVMAP
+        </div>
+        <div class="subtitle">
+            PowerVM Automation Portal
+        </div>
+    </div>
+
+    <div class="version">
+        Version 0.2
+    </div>
+
+</header>
+
+<div class="system-banner">
+
+    <div>
+        <strong>Managed System</strong><br>
+        {{ managed_system or "NO LLEGA LA VARIABLE" }}
+    </div>
+
+    <div>
+        <strong>Architecture</strong><br>
+        IBM Power11
+    </div>
+
+    <div>
+        <strong>LPARs</strong><br>
+        {{ lpars|length }}
+    </div>
+
+    <div>
+        <strong>Connection</strong><br>
+        🟢 Connected
+    </div>
+
+</div>
+
+<div class="container">
+
+<h2>LPAR Control Panel</h2>
+
+<div class="card">
+<h3>Managed System</h3>
+<b>{{ managed_system }}</b>
+</div>
+
+
+{% include "components/lpar_selector.html" %}
+
+{% include "components/lpar_operations.html" %}
+
+<hr>
+
+{% include "components/lpar_status.html" %}
+
+<div class="row">
+    <div class="column">
+        {% include "components/lpar_general.html" %}
+    </div>
+    <div class="column">
+        {% include "components/lpar_cpu_memory.html" %}
+    </div>
+</div>

@@ -1,0 +1,60 @@
+<div class="card">
+    <h3>General Information</h3>
+
+<table class="info-table">
+
+{% if details %}
+
+<table class="info-table">
+<tr>
+    <td><b>Name</b></td>
+    <td>{{ details.name }}</td>
+</tr>
+
+<tr>
+    <td><b>State</b></td>
+    <td>{{ details.state }}</td>
+</tr>
+
+<tr>
+    <td><b>Environment</b></td>
+    <td>{{ details.lpar_env }}</td>
+</tr>
+
+<tr>
+    <td><b>Operating System</b></td>
+    <td>{{ details.os_version }}</td>
+</tr>
+
+<tr>
+    <td><b>Current Profile</b></td>
+    <td>{{ details.curr_profile }}</td>
+</tr>
+
+<tr>
+    <td><b>Default Profile</b></td>
+    <td>{{ details.default_profile }}</td>
+</tr>
+
+<tr>
+    <td><b>RMC State</b></td>
+    <td>{{ details.rmc_state }}</td>
+</tr>
+
+<tr>
+    <td><b>RMC IP</b></td>
+    <td>{{ details.rmc_ipaddr }}</td>
+</tr>
+
+<tr>
+    <td><b>Serial Number</b></td>
+    <td>{{ details.logical_serial_num }}</td>
+</tr>
+
+</table>
+
+{% endif %}
+
+</table>
+
+</div>

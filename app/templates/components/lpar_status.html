@@ -1,0 +1,28 @@
+<h3>LPAR Status</h3>
+
+<table border="1" cellpadding="5">
+<tr>
+    <th>LPAR</th>
+    <th>Status</th>
+</tr>
+
+{% for lpar in lpars %}
+<tr>
+    <td>{{ lpar.name }}</td>
+    <td>
+        {% if lpar.state == "Running" %}
+            <span class="badge badge-running">
+                Running
+            </span>
+        {% elif lpar.state == "Not Activated" %}
+            <span class="badge badge-off">
+                Not Activated
+            </span>
+        {% else %}
+            🟡 {{ lpar.state }}
+        {% endif %}
+    </td>
+</tr>
+{% endfor %}
+
+</table>
