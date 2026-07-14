@@ -20,6 +20,7 @@ PVMAP is developed using **Python** and **Flask**, communicating directly with t
 
 ---
 ## Why PVMAP?
+
 PVMAP was born from years of administering IBM Power Systems in production environments.
 
 During that time, many repetitive operational tasks required manual intervention through the HMC.
@@ -44,11 +45,7 @@ The goal of this project is to provide a modern, lightweight and extensible auto
 
 ## 🖼 Dashboard
 
-> *(Screenshot will be added in the next release.)*
-
-<!--
-![Dashboard](assets/screenshots/dashboard.png)
--->
+![PVMAP Dashboard](assets/screenshots/dashboard.png)
 
 ---
 
