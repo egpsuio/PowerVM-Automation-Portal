@@ -2,6 +2,8 @@
 
 # ⚡ PowerVM Automation Portal (PVMAP)
 
+Built by an IBM Power Administrator, designed for IBM Power Administrators.
+
 A modern web administration portal for **IBM Power Systems**, focused on simplifying the management and automation of PowerVM environments.
 
 > **Current Version:** v0.2.0-alpha
@@ -15,6 +17,14 @@ PowerVM Automation Portal (**PVMAP**) is an administration tool designed for IBM
 The project was born from the daily operational needs of IBM Power administrators who require a lightweight, practical, and extensible platform to automate repetitive tasks without relying on large management suites.
 
 PVMAP is developed using **Python** and **Flask**, communicating directly with the **IBM Hardware Management Console (HMC)** through secure SSH commands.
+
+---
+## Why PVMAP?
+PVMAP was born from years of administering IBM Power Systems in production environments.
+
+During that time, many repetitive operational tasks required manual intervention through the HMC.
+
+The goal of this project is to provide a modern, lightweight and extensible automation portal focused on IBM Power administrators.
 
 ---
 
@@ -115,3 +125,7 @@ config/config_local.example.py
 ```
 
 and configure your own HMC credentials.
+
+## License
+
+This project is licensed under the Apache License 2.0. See the `LICENSE` file for details.
